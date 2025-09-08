@@ -1,0 +1,163 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto Flex', sans-serif;
+    text-align:left;
+}
+
+
+
+.first-box{
+    margin: 0;
+    padding: 0;
+    background-image: url("Assets/Img-Initial.jpg");
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+    width: 100%; 
+    height: 123vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    /* justify-content: flex-end; */
+
+}
+h1{
+    color: #fff;
+    text-shadow: #000 3px 2px 3px;
+}
+
+.principal-menu{
+    width: 100%;
+    height: 75px;
+    color: #dcb90b;
+    font-size: 1rem;
+    background-color: black;
+}
+
+ul{
+    height: 75px;
+    border: solid #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    color: #dcb90b;
+    width: 10%;
+    height: 2.5%;
+}
+
+.general{
+    color: #dcb90b;
+    margin-bottom: 8px;
+    text-shadow: #000 3px 2px 3px;
+}
+
+.read-more{
+    background-color: #dcb90b;
+    border: solid 1px #dcb90b;
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    font-size: 14px;
+    line-height: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    text-shadow: #000 0.5px 0.5px 0.5px;
+}
+
+
+h2{
+     color: #dcb90b;
+}
+
+
+
+
+
+
+
+footer{
+    background-color: black;
+    color: #dcb90b;
+    text-align: center;
+    padding: 12px 0;
+}
+
+
+
+
+
+/* HEADER END */
+
+
+
+.latest-news {
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+    color: #dcb90b;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+}
+
+.view-all {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.view-all img {
+    margin-left: 8px;
+    border-radius: 50%;
+}
+
+/* .news-cards{
+    border: groove black;   
+    display: flex;
+    flex-wrap: wrap;
+} */
+.news-cards img{
+    border: solid black;
+    width: 20%;
+    height: 20%;
+}
+h4{
+    color: #dcb90b;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+
+.third-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;    
+}
+
+
+/* parte dois do terceiro box-> section main */
+.latest-video {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: #dcb90b;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+}
